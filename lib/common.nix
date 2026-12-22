@@ -41,6 +41,7 @@ let
   # 共通のCLIパッケージ
   commonCliModules = [
     ../home-manager/cli-packages
+    ../home-manager/fpga
     ../home-manager/nvim
     ../home-manager/zsh
     ../home-manager/git
